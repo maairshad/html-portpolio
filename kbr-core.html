@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Al-Khobar</Al-Khobar></title>
+    <style>
+    body{
+        background-color: bisque;
+    }
+    h2{
+    background-color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 9px;
+    color: white;
+   }
+    nav{
+    
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 15px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+    .home{
+        background-color: blue;
+
+    }
+    
+    table, th, td{
+        padding: 5px;
+        border: 3px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        font-size: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        font-weight: 600;
+        text-align: center;    
+    }
+     
+    td{
+        font-style: oblique;
+        padding-left: 10px;
+    }           
+    th{
+        padding: 8px;
+        background-color: aquamarine;
+        font-family: Garamond; 
+                             
+    }
+    
+    #access{
+       
+        font-size: 100px;
+    }
+    .space{
+      background-color: brown;
+      border: solid 1px;
+      color: white;
+      
+    }
+     
+   
+    .dropdown{
+        width: 100%;
+        background-color: darkgreen;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+        border-radius: 8px;
+      
+    }
+    .dropdown-ul {
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+       
+    }
+    .dropdown-ul>li{
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .dropdown-ul>li>a{
+        color: white;
+        text-decoration: none;
+    }
+    #even{
+            background-color: aquamarine;
+    
+    }        
+    
+    </style>
+</head>
+<body>
+    <center>
+    <h2>Al-Khobar Network Applience</h2>
+    </center>
+ <center>
+        <nav>
+            <ul>
+                <li class="home"><a href="index.html">Home</a></li>
+                <li><a href="tak.html">TAK</a></li>
+                <li><a href="oly.html">OLY</a></li>
+                <li><a href="ryn.html">RYN</a></li>
+                <li><a href="swd.html">SWD</a></li>
+                <li><a href="kbr.html">KBR</a></li>
+                <li><a href="qas.html">QAS</a></li>
+                <li><a href="cs.html">CS</a></li>
+                <li><a href="cs2.html">CS2</a></li>
+                <li><a href="sawh.html">SAWH</a></li>
+                <li><a href="bah.html">BAH</a></li>
+                <li><a href="dxb.html">DXB</a></li>
+                <li><a href="nrjs.html">NRJS</a></li>
+                <li><a href="gdr.html">GDR</a></li>
+                <li><a href="dq.html">DQ</a></li>
+                <li><a href="tsy.html">TSY</a></li>
+                <li><a href="Jed-Fah.html">Jed-Fah</a></li>
+                <li><a href="shf.html">SHF</a></li>
+                <li><a href="mtak.html">MTAK</a></li>
+                <li><a href="KHJ.html">KHJ</a></li>
+                <li><a href="ham.html">HAM</a></li>
+                <li><a href="Jed-Muh.html">Jed-Moh</a></li>
+               
+            </ul>
+        </nav>
+    </center>
+      <center>
+    
+    </center>
+     <div class="dropdown">
+        <ul class="dropdown-ul">
+            <li><a href="kbr-core.html">Core & Edge Switches</a></li>
+            <li><a href="#">Firewall</a></li>
+            <li><a href="#">DC Swithces</a></li>
+            <li><a href="#">RiverBed</a></li>
+        </ul>
+    </div>    
+
+     <table>
+        
+        <th colspan="3"><h3 >Core & Access Switches</h3></th>
+        </tr>
+    <tr>
+        <th>Branch Name</th>
+        <th>Core Name</th>
+        <th>IP Address</th>
+        
+    </tr>
+    <div>
+    <tr id="even">
+        <td rowspan="2">Al-Khobar (KBR)</td>
+        <td>KBR-Core1</td>
+        <td>192.168.90.1</td>
+        
+       
+       
+      <tr id="even">
+        <td>KBR-Core2</td>
+        <td>192.168.90.2 </td>
+        
+        <tr><th class="space" colspan="4"></th></tr>
+        
+      </tr>
+     <th colspan="3"><h3>Access Switches & IPs</h3></th>
+     <tr><th class="space" colspan="4">Basement -1</th></tr>
+     <tr>
+        <td>Floor</td>
+        <td>Zone</td>
+        <td>IP Address</td>
+        <tr>
+    <tr>
+        <td rowspan="7">B1</td>
+        <td>KBR-B1-ZA-R1</td>
+        <td>192.168.90.30</td>
+    </tr>  
+     <tr>
+        
+        <td>KBR-B1 ZB-R1</td>
+        <td>192.168.90.31</td>
+    </tr>
+     <tr>
+        <td>KBR-B1-ZC-R1</td>
+        <td>192.168.90.32</td>
+    </tr>
+     <tr>
+        <td>KBR-B1-ZC-R2</td>
+        <td>192.168.90.33</td>
+    </tr>
+    <tr>
+        <td>KBR-B1-ZD-R1</td>
+        <td>192.168.90.34</td>
+    </tr>
+    <tr>
+        <td>KBR-B1-ZD-R2</td>
+        <td>192.168.90.35</td>
+    </tr>
+    <tr>
+        <td>KBR-B1-ZE-R1</td>
+        <td>192.168.90.36</td>
+    </tr>
+    <tr><th class="space" colspan="4">Ground Floor</th></tr>
+
+    <tr id="even">
+        <td rowspan="9">GF</td>
+        <td>KBR-GF-ZA-R1</td>
+        <td>192.168.90.40</td>
+    </tr>  
+     <tr id="even">
+        <td>KBR-GF-ZA-R2</td>
+        <td>192.168.90.41</td>
+    </tr> 
+     <tr id="even">
+        <td>KBR-GF-ZA-R3</td>
+        <td>192.168.90.42</td>
+    </tr>
+     <tr id="even">
+        <td>KBR-GF-ZB-R1</td>
+        <td>192.168.90.43</td>
+    </tr>
+     <tr id="even">
+        <td>KBR-GF-ZB-R2</td>
+        <td>192.168.90.44</td>
+    </tr>
+     <tr id="even">
+        <td>KBR-GF-ZB-R3</td>
+        <td>192.168.90.45</td>
+    </tr>
+     <tr id="even">
+        <td>KBR-GF-ZC-R1</td>
+        <td>192.168.90.46</td>
+    </tr>
+     <tr id="even">
+        <td>KBR-GF-ZC-R2</td>
+        <td>192.168.90.47</td>
+    </tr>
+     <tr id="even">
+        <td>KBR-GF-ZC-R3</td>
+        <td>192.168.90.48</td>
+    </tr>
+    <tr><th class="space" colspan="4">Floor -1</th></tr>
+    <tr>
+        <td rowspan="9">F1</td>
+        <td>KBR-F1-ZA-R1 </td>
+        <td>192.168.90.50</td>
+    </tr>  
+     <tr>
+        <td>KBR-F1-ZA-R2</td>
+        <td>192.168.90.51</td>
+    </tr> 
+     <tr>
+        <td>KBR-F1-ZA-R3</td>
+        <td>192.168.90.52</td>
+    </tr>
+    <tr>
+        <td>KBR-F1-ZB-R1</td>
+        <td>192.168.90.53</td>
+    </tr> 
+    <tr>
+        <td>KBR-F1-ZB-R2</td>
+        <td>192.168.90.54</td>
+    </tr> 
+    <tr>
+        <td>KBR-F1-ZB-R3</td>
+        <td>192.168.90.55</td>
+    </tr> 
+    <tr>
+        <td>KBR-F1-ZC-R1</td>
+        <td>192.168.90.56</td>
+    </tr> 
+    <tr>
+        <td>KBR-F1-ZC-R2</td>
+        <td>192.168.90.57</td>
+    </tr> 
+    <tr>
+        <td>KBR-F1-ZC-R3</td>
+        <td>192.168.90.58</td>
+    </tr> 
+    <tr><th class="space" colspan="4">Floor -2</th></tr>
+     <tr id="even">
+        <td rowspan="10">F2</td>
+        <td>KBR-F2-ZA-R1</td>
+        <td>192.168.90.60</td>
+    </tr>
+    <tr id="even">
+        <td>KBR-F2-ZA-R2</td>
+        <td>192.168.90.61</td>
+    </tr> 
+    <tr id="even">
+        <td>KBR-F2-ZA-R3</td>
+        <td>192.168.90.62</td>
+    </tr> 
+    <tr id="even">
+        <td>KBR-F2-ZB-R1</td>
+        <td>192.168.90.63</td>
+    </tr> 
+    <tr id="even">
+        <td>KBR-F2-ZB-R2</td>
+        <td>192.168.90.64</td>
+    </tr> 
+    <tr id="even">
+        <td>KKBR-F2-ZB-R3</td>
+        <td>192.168.90.65</td>
+    </tr> 
+    <tr id="even">
+        <td>KBR-F2-ZC-R1-S1</td>
+        <td>192.168.90.66</td>
+    </tr> 
+    <tr id="even">
+        <td>KBR-F2-ZC-R1-S1</td>
+        <td>192.168.90.67</td>
+    </tr> 
+    <tr id="even">
+        <td>KBR-F2-ZC-R2</td>
+        <td>192.168.90.68</td>
+    </tr>
+   <tr id="even">
+        <td>KBR-F2-ZC-R3</td>
+        <td>192.168.90.69</td>
+    </tr>
+    <tr><th class="space" colspan="4">Floor -3</th></tr>
+     <tr>
+        <td rowspan="16">F3</td>
+        <td>KBR-F3-ZA-R1</td>
+        <td>192.168.90.70</td>
+    </tr>  
+     <tr>
+        <td>KBR-F3-ZA-R2</td>
+        <td>192.168.90.71</td>
+    </tr> 
+      <tr>
+        <td>KBR-F3-ZA-R3</td>
+        <td>192.168.90.72</td>
+    </tr> 
+     <tr>
+        <td>KBR-F3-ZA-R4</td>
+        <td>192.168.90.73</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZB-R1-S1</td>
+        <td>192.168.90.74</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZB-R1-S2</td>
+        <td>192.168.90.75</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZB-R2</td>
+        <td>192.168.90.76</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZB-R3-S1</td>
+        <td>192.168.90.77</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZB-R3-S2</td>
+        <td>192.168.90.78</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZB-R4</td>
+        <td>192.168.90.79</td>
+    </tr>
+     <tr>
+        <td>KBR-F3-ZB-R5-S1</td>
+        <td>192.168.90.80</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZB-R5-S2</td>
+        <td>192.168.90.81</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZC-R1-S1</td>
+        <td>192.168.90.82</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZC-R1-S2</td>
+        <td>192.168.90.83</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZC-R2-S1</td>
+        <td>192.168.90.84</td>
+    </tr>
+    <tr>
+        <td>KBR-F3-ZC-R2-S2</td>
+        <td>192.168.90.85</td>
+    </tr>
+    <tr><th class="space" colspan="4">Floor -4</th></tr>
+       <tr id="even">
+        <td rowspan="10">F4</td>
+        <td>KBR-F4-ZA-R1</td>
+        <td>192.168.90.90</td>
+    </tr>  
+     <tr id="even">
+        <td>KBR-F4-ZA-R2</td>
+        <td>192.168.90.91</td>
+     </tr> 
+      <tr id="even"> 
+        <td>KBR-F4-ZA-R3</td>
+        <td>192.168.90.92</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-F4-ZB-R1</td>
+        <td>192.168.90.93</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-F4-ZB-R2</td>
+        <td>192.168.90.94</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-F4-ZB-R3</td>
+        <td>192.168.90.95</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-F4-ZC-R1</td>
+        <td>192.168.90.96</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-F4-ZC-R2-S1</td>
+        <td>192.168.90.97</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-F4-ZC-R2-S2</td>
+        <td>192.168.90.98</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-F4-ZC-R3</td>
+        <td>192.168.90.99</td>
+     </tr>
+     <tr>
+     </tr>
+     <tr><th class="space" colspan="4">Floor -5</th></tr>
+     <tr>
+        <td rowspan="9">F5</td>
+        <td>KBR-F5-ZA-R1</td>
+        <td>192.168.90.100</td>
+    </tr>  
+     <tr>
+        <td>KBR-F5-ZA-R2</td>
+        <td>192.168.90.101</td>
+     </tr> 
+     <tr>
+        <td>KBR-F5-ZA-R3</td>
+        <td>192.168.90.102</td>
+    </tr>
+    <tr>
+        <td>KBR-F5-ZB-R1</td>
+        <td>192.168.90.103</td>
+     </tr>
+     <tr>
+        <td>KBR-F5-ZB-R2</td>
+        <td>192.168.90.104</td>
+     </tr>
+     <tr>
+        <td>KBR-F5-ZB-R3</td>
+        <td>192.168.90.105</td>
+     </tr>
+     <tr>
+        <td>KBR-F5-ZC-R1</td>
+        <td>192.168.90.106</td>
+     </tr>
+     <tr>
+        <td>KBR-F5-ZC-R2</td>
+        <td>192.168.90.107</td>
+     </tr>
+     <tr>
+        <td>KBR-F5-ZC-R3</td>
+        <td>192.168.90.108</td>
+     </tr>
+     <tr><th class="space" colspan="4">Floor -6</th></tr>
+     <tr>
+        <td rowspan="9">F6</td>
+        <td>KBR-F6-ZA-R1</td>
+        <td>192.168.90.110</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZA-R2</td>
+        <td>192.168.90.111</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZA-R3</td>
+        <td>192.168.90.112</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZB-R1</td>
+        <td>192.168.90.113</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZB-R2</td>
+        <td>192.168.90.114</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZB-R3</td>
+        <td>192.168.90.115</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZC-R1</td>
+        <td>192.168.90.116</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZC-R2</td>
+        <td>192.168.90.117</td>
+     </tr>
+     <tr>
+        <td>KBR-F6-ZC-R3</td>
+        <td>192.168.90.118</td>
+     </tr>
+     </tr>
+     <tr><th class="space" colspan="4">Floor -7</th></tr>
+      <tr id="even">
+        <td rowspan="4">F7</td>
+        <td>KBR-FLR-7-MDF </td>
+        <td>192.168.90.119</td>
+    </tr>  
+     <tr id="even">
+        <td>KBR-FLR-7-AUD-ZA-R1</td>
+        <td>192.168.90.120</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-FLR-7-AUD-ZA-R2</td>
+        <td>192.168.90.121</td>
+     </tr>
+     <tr id="even">
+        <td>KBR-FLR-7-AUD-ZB</td>
+        <td>192.168.90.122</td>
+     </tr>
+     <tr><th class="space" colspan="4">Floor -9</th></tr>
+      <tr>
+        <td>F9</td>
+        <td>KBR-FLR-9</td>
+        <td>192.168.90.123</td>
+    </tr>  
+    <tr><th class="space" colspan="4">Floor -10</th></tr>
+     <tr id="even">
+        <td>F10</td>
+        <td>KBR-FLR-10</td>
+        <td>192.168.90.124</td>
+     </tr>
+     <tr><th class="space" colspan="4">Floor -11</th></tr>
+      <tr>
+        <td>F11</td>
+        <td>Zone A </td>
+        <td>192.168.90.125</td>
+    </tr> 
+    <tr><th class="space" colspan="4">Floor -12</th></tr>
+    <tr id="even">
+        <td>F12</td>
+        <td>KBR-FLR-12</td>
+        <td>192.168.90.126</td>
+    </tr>
+    <tr><tr><th class="space" colspan="4">Floor -14</th>
+    <tr>
+        <td>Floor 14</td>
+        <td>KBR-FLR-14</td>
+        <td>192.168.90.127</td>
+    </tr>
+    <tr><tr><th class="space" colspan="4">Floor -15</th>
+    <tr id="even">
+        <td>Floor 15</td>
+        <td>KBR-FLR-15</td>
+        <td>192.168.90.128</td>
+    </tr>
+    <tr><tr><th class="space" colspan="4">Floor -16</th>
+    <tr>
+        <td>Floor 16</td>
+        <td>KBR-FLR-16</td>
+        <td>192.168.90.129</td>
+    </tr>
+    <tr><th class="space" colspan="4">Floor -17</th></tr>
+      <tr>
+        <td>Floor 17</td>
+        <td>KBR-FLR-17</td>
+        <td>192.168.90.130</td>
+      </tr>  
+    <tr><th class="space" colspan="4">Floor -18</th></tr>
+    <tr>
+        <td>Floor 18</td>
+        <td>KBR-FLR-18</td>
+        <td>192.168.90.131</td>
+    </tr> 
+    <tr>
+       <td>FACADE 18</td>
+        <td>KBR-FLR-18-FACADE</td>
+        <td>192.168.90.132</td>
+    </tr> 
+    <tr><th class="space" colspan="4"></th></tr>
+    <tr>
+        <td>Pharmacy</td>
+        <td>KBR-Pharmacy</td>
+        <td>192.168.90.133</td>
+    </tr>
+    <tr><th class="space" colspan="4"></th></tr>
+    <tr>
+        <td>Engineering</td>
+        <td>KBR-Engineering</td>
+        <td>192.168.90.134</td>
+    </tr>
+    <tr>
+        <td>Elevator-2</td>
+        <td>KBR_Elev_2</td>
+        <td>192.168.90.135</td>
+    </tr>
+    <tr>
+        <td>Elevator-5</td>
+        <td>KBR_Elev_5</td>
+        <td>192.168.90.139</td>
+    </tr>
+    <tr>
+        <td>Elevator-9</td>
+        <td>KBR_Elev_9</td>
+        <td>192.168.90.143</td>
+    </tr>
+    <tr>
+        <td>Elevator-11</td>
+        <td>KBR_Elev_11</td>
+        <td>192.168.90.145</td>
+    </tr>
+    <tr>
+        <td>Elevator-12</td>
+        <td>KBR_Elev_12</td>
+        <td>192.168.90.146</td>
+    </tr>
+    </div>
+    <table>
+</body>
+</html>

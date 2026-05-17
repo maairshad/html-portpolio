@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Core Switches</title>
+    <style>
+    body{
+        background-color: bisque;
+        padding-left: 20px;
+    }
+    table, th, td{
+        padding: 5px;
+        border: 2px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        font-size: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        font-weight: 600;
+        text-align: center;       
+    }
+    td{
+        font-style: oblique;
+        padding-left: 10px;
+    }           
+    th{
+        padding: 8px;
+        background-color: aqua;
+        font-family: Garamond;                       
+    }
+    h2{
+        float: left;            
+        background-color: blue;            
+        transition: all 0.5s linear;
+        transform: skew(-20deg); 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+
+    }
+    h2:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+        h2:first-child{
+            border-radius: 8px 8px 8px 8px;
+        }
+        h1{
+        background-color: blueviolet;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border-radius: 9px;    
+        display: inline-block;
+        }
+        #even{
+            background-color: darkcyan;
+            
+        }
+        #odd{
+            background-color: aliceblue; 
+            
+        }
+      
+    h2 a{
+        text-decoration: none; 
+    }
+   
+    h2 a{
+        text-decoration: none; 
+    }
+    
+   
+   h1{
+    background-color: blueviolet;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 9px;
+    display: block;
+    color: white;
+   }
+    nav{
+    
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 25px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+    .home{
+        background-color: blue;
+    } 
+    .core{
+       font-size: 25px;
+       display: inline;
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       font-style: oblique;
+       
+    }
+    .space{
+      background-color: brown;
+      
+    }
+   
+     </style>
+</head>
+<body>
+    <center>
+        <h1>All Project Core, Edge Switches & IP Addresses</h1>
+        </center>
+        <center>
+        <nav>
+            <ul>
+                <li class="home"><a href="index.html">Home</a></li>
+                <li><a href="coreswitch.html">Core SWs</a></li>
+                <li><a href="aggreation.html">Aggreation SWs</a></li>
+                <li><a href="serverfarm.html">Server Farm SWs</a></li>
+                <li><a href="paloalto.html">Firewall</a></li>
+                <li><a href="riverbed.html">Riverbed</a></li>
+                <li><a href="f5.html">F5</a></li>
+                <li><a href="controller.html">Wireless Controller</a></li>
+                <li><a href="edgeswitch.html">Edge SWs</a></li>              
+                   
+            </ul>
+        </nav>
+    </center>
+   
+      
+    <table>
+        
+        <th colspan="4"><h3 class="core">Core & Edge Switches - IP Address</h3></th>
+        </tr>
+    <tr>
+        <th>Branch Name</th>
+        <th>Core Name</th>
+        <th>IP Address</th>
+        <th>Loopback IP</th>
+    </tr>
+    <div>
+    <tr id="even">
+        <td rowspan="2">Takhassusi (TAK)</td>
+        <td>TAK-Core1</td>
+        <td>192.168.105.1</td>
+        <td>10.70.2.1</td>
+        </tr>
+       
+      <tr id="even">
+        <td>TAK-Core2</td>
+        <td>192.168.105.2</td>
+        <td>10.70.2.2</td>
+        <tr><th class="space" colspan="4"></th></tr>
+      </tr>
+    </div>
+      <tr id="odd">
+        <td rowspan="2">Rayyan (RAY)</td>
+        <td>RAY-Core1</td>
+        <td>192.168.104.1</td>
+        <td></td>
+      </td> 
+    <tr id="odd">
+        <td>RAY-Core2</td>
+        <td>192.168.104.2</td>
+        <td></td>
+        <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="even">
+        <td rowspan="2">Olaya (OLY)</td>
+        <td>OLY-Core1</td>
+        <td>192.168.100.253</td>
+        <td></td>
+        </tr>
+       
+      <tr id="even">
+        <td>OLY-Core2</td>
+        <td>192.168.100.254</td>
+        <td></td>
+        <tr><th class="space" colspan="4"></th></tr>
+      </tr>
+      <tr id="odd">
+      <td rowspan="2">Sweidi (SWD)</td>
+        <td>SWD-Core1</td>
+        <td>192.168.80.1</td>
+        <td></td>
+        </tr>
+       
+      <tr id="odd">
+        <td>SWD-Core2</td>
+        <td>192.168.80.2</td>
+        <td></td>
+        <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="even">
+        <td rowspan="2">Cloud Solution (CS)</td>
+        <td>CS-Core1</td>
+        <td>192.168.102.253</td>
+        <td></td>
+        </tr>
+       
+      <tr id="even">
+        <td>CS-Core2</td>
+        <td>192.168.102.254</td>
+        <td></td>
+        <tr><th class="space" colspan="4"></th></tr>
+      </tr>
+      <tr id="odd">
+        <td rowspan="2">Al Khobar (KBR)</td>
+        <td>KBR-Core1</td>
+        <td>192.168.90.5</td>
+        <td></td>
+        </tr>
+       
+      <tr id="odd">
+        <td>KBR-Core2</td>
+        <td>192.168.90.6</td>
+        <td></td>
+        <tr><th class="space" colspan="4"></th></tr>
+      </tr>
+      <tr id="even">
+        <td rowspan="2">Al Qassim (QAS)</td>
+        <td>QAS-Core1</td>
+        <td>192.168.101.1</td>
+        <td>10.60.2.1</td>
+        </tr>
+       
+      <tr id="even">
+        <td>QAS-Core2</td>
+        <td>192.168.101.2</td>
+        <td>10.60.2.4</td>
+        <tr><th class="space" colspan="4"></th></tr>
+      </tr>
+      <tr id="odd">
+        <td rowspan="2">Bahrain (BAH)</td>
+        <td>BAH-Core1</td>
+        <td>192.168.110.1</td>
+        <td></td>
+        </tr>
+       
+      <tr id="odd">
+        <td>BAH-Core2</td>
+        <td>192.168.110.2</td>
+        <td></td>
+        <tr><th class="space" colspan="4"></th></tr>
+      </tr>
+      <tr id="even">
+        <td rowspan="2">Cloud Solution2 (CS2)</td>
+        <td>CS2_CORE1</td>
+        <td>192.168.21.1</td>
+        <td></td>
+        </tr>
+       
+      <tr id="even">
+        <td>CS2_CORE2</td>
+        <td>192.168.21.2</td>
+        <td></td>
+        <tr><th class="space" colspan="4"></th></tr>
+      </tr>
+      <tr id="odd">
+      <td rowspan="7">Dubai (DXB)</td>
+      <td>DXB-CORE1</td>
+      <td>192.168.120.1</td>
+      <td></td>
+      </tr>
+       
+    <tr id="odd">
+      <td>DXB-CORE2</td>
+      <td>192.168.120.2</td>
+      <td></td>
+    </tr>
+    <tr id="odd">
+    
+      <td>Building 57-CORE1</td>
+      <td>192.168.120.3</td>
+      <td></td>
+      </tr>
+     
+    <tr id="odd">
+      <td>Building 57-CORE2</td>
+      <td>192.168.120.4</td>
+      <td></td>
+    </tr>
+    <tr id="odd">
+        
+        <td>BDXB-BLDG-27</td>
+        <td>10.124.10.254</td>
+        <td></td>
+      </tr>
+      <tr id="odd">
+      
+      <td>DXB_BLD51_CORE1</td>
+      <td>192.168.123.253</td>
+      <td></td>
+      </tr>
+     
+    <tr id="odd">
+      <td>DXB_BLD51_CORE2</td>
+      <td>192.168.123.254</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="even">
+    <td rowspan="2">Narjis (NJRS)</td>
+      <td>Narjis-Core-1</td>
+      <td>192.168.24.1</td>
+      <td>10.24.2.1</td>
+      
+      </tr>
+     
+    <tr id="even">
+      <td>Narjis-Core-2</td>
+      <td>192.168.24.2</td>
+      <td>10.24.2.2</td>
+      <tr><th class="space" colspan="4"></th></tr>
+      
+    </tr>
+    <tr id="odd">
+      <td rowspan="2">Al Ghadir (GDR)</td>
+      <td>GDR-Core-1</td>
+      <td>192.168.26.1</td>
+      <td></td>
+      
+      </tr>
+         
+    <tr id="odd">
+      <td>GDR-Core-2</td>
+      <td>192.168.26.2</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="even">
+      <td rowspan="2">Taswiyat (TSY)</td>
+      <td>TSY-Core-1</td>
+      <td>192.168.135.253</td>
+      <td></td>
+    </tr>
+         
+    <tr id="even">
+      <td>TSY-Core-2</td>
+      <td>192.168.135.254</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="odd">
+      <td rowspan="2">Jeddah (GJED)</td>
+      <td>GJED-Core-1</td>
+      <td>192.168.130.1</td>
+      <td></td>
+    </tr>
+         
+    <tr id="odd">
+      <td>GJED-Core-2</td>
+      <td>192.168.130.2</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="even">
+      <td rowspan="2">Sahafa (SHF)</td>
+      <td>SHF-Core-1</td>
+      <td>192.168.98.11</td>
+      <td></td>
+    </tr>
+        
+    <tr id="even">
+      <td>SHF-Core-2</td>
+      <td>192.168.98.12</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="odd">
+      <td rowspan="2">Diplomat Quarters (DQ)</td>
+      <td>DQ-Core-1</td>
+      <td>192.168.85.1</td>
+      <td></td>
+    </tr>
+         
+    <tr id="odd">
+      <td>DQ-Core-2</td>
+      <td>192.168.85.2</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+    <tr id="even">
+      <td>Sulay Agility</td>
+      <td>SLY-Core1</td>
+      <td>192.168.77.254</td>
+      <td>10.77.2.1</td>
+      <tr><th class="space" colspan="4"></th></tr>
+         
+    </tr>
+    
+    <tr id="odd">
+      <td>Malaz Ajaji Dental</td>
+      <td>MLZ-Core1</td>
+      <td>192.168.56.1</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+
+           
+    </tr>  
+    <tr id="even">
+      <td rowspan="2">Digital City</td>
+      <td>DC-Core1</td>
+      <td>10.25.1.2</td>
+      <td></td>
+
+      <tr id="even">
+       
+        <td>DC-Core2</td>
+        <td>10.25.1.2</td>
+        <td></td>
+        
+      </tr>
+      <tr id="odd">
+      <td rowspan="2">HAMRA</td>
+      <td>HAM-Core-1</td>
+      <td>192.168.45.5</td>
+      <td></td>
+    </tr>
+         
+    <tr id="odd">
+      <td>HAM-Core-2</td>
+      <td>192.168.45.6</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+       <tr id="even">
+      <td rowspan="2">MTAK</td>
+      <td>MTAK-Core-1</td>
+      <td>192.168.71.5</td>
+      <td></td>
+    </tr>
+         
+    <tr id="even">
+      <td>MTAK-Core-2</td>
+      <td>192.168.45.6</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+      
+     <tr id="odd">
+      <td rowspan="2">Al-Kharj</td>
+      <td>KHJ-Core-1</td>
+      <td>192.168.140.9</td>
+      <td></td>
+    </tr>
+         
+    <tr id="odd">
+      <td>KHJ-Core-2</td>
+      <td>192.168.140.10</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    
+    </tr>
+     <tr id="even">
+      <td rowspan="2">Khobar MC</td>
+      <td>KMC-Core-1</td>
+      <td>192.168.91.1</td>
+      <td></td>
+    </tr>
+         
+    <tr id="even">
+      <td>KMC-Core-2</td>
+      <td>192.168.91.2</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+    </tr>
+     
+     <tr id="odd">
+      <td rowspan="2">Muhamadiya</td>
+      <td>MUH-Core-1</td>
+      <td>192.168.136.15</td>
+      <td></td>
+    </tr>
+         
+    <tr id="odd">
+      <td>MUH-Core-2</td>
+      <td>192.168.136.16</td>
+      <td></td>
+      <tr><th class="space" colspan="4"></th></tr>
+         
+    </tr>
+    </tr>
+     <tr id="even">
+      <td rowspan="2">Buraidah MC</td>
+      <td>BMC-Core-1</td>
+      <td>192.168.61.1</td>
+      <td></td>
+    </tr
+   
+</table>
+</body>
+</html>

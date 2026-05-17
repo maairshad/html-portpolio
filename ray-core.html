@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Rayyan</title>
+    <style>
+    body{
+        background-color: bisque;
+    }
+    h2{
+    background-color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 9px;
+    color: white;
+   }
+    nav{
+    
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 15px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+    .home{
+        background-color: blue;
+
+    }
+    
+    table, th, td{
+        padding: 5px;
+        border: 3px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        font-size: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        font-weight: 600;
+        text-align: center;    
+    }
+     
+    td{
+        font-style: oblique;
+        padding-left: 10px;
+    }           
+    th{
+        padding: 8px;
+        background-color: aquamarine;
+        font-family: Garamond; 
+                             
+    }
+    
+    #access{
+        background-color: aquamarine;
+        font-size: 100px;
+    }
+    .space{
+      background-color: brown;
+      border: solid 0.5px;
+     
+      
+    }
+     
+   
+    .dropdown{
+        width: 100%;
+        background-color: darkgreen;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+        border-radius: 8px;
+      
+    }
+    .dropdown-ul {
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+       
+    }
+    .dropdown-ul>li{
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .dropdown-ul>li>a{
+        color: white;
+        text-decoration: none;
+    }
+    .dropdown{
+        width: 100%;
+        background-color: darkgreen;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+      
+    }
+    .dropdown-ul {
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+        
+    }
+    .dropdown-ul>li{
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .dropdown-ul>li>a{
+        color: white;
+        text-decoration: none;
+    }
+    </style>
+</head>
+<body>
+    <center>
+    <h2>Rayyan Network Applience</h2>
+    </center>
+ <center>
+        <nav>
+            <ul>
+                <li class="home"><a href="index.html">Home</a></li>
+                <li><a href="tak.html">TAK</a></li>
+                <li><a href="oly.html">OLY</a></li>
+                <li><a href="ryn.html">RYN</a></li>
+                <li><a href="swd.html">SWD</a></li>
+                <li><a href="kbr.html">KBR</a></li>
+                <li><a href="qas.html">QAS</a></li>
+                <li><a href="cs.html">CS</a></li>
+                <li><a href="cs2.html">CS2</a></li>
+                <li><a href="sawh.html">SAWH</a></li>
+                <li><a href="bah.html">BAH</a></li>
+                <li><a href="dxb.html">DXB</a></li>
+                <li><a href="nrjs.html">NRJS</a></li>
+                <li><a href="gdr.html">GDR</a></li>
+                <li><a href="dq.html">DQ</a></li>
+                <li><a href="tsy.html">TSY</a></li>
+                <li><a href="Jed-Fah.html">Jed-Fah</a></li>
+                <li><a href="shf.html">SHF</a></li>
+                <li><a href="mtak.html">MTAK</a></li>
+                <li><a href="KHJ.html">KHJ</a></li>
+                <li><a href="ham.html">HAM</a></li>
+                <li><a href="Jed-Muh.html">Jed-Moh</a></li>
+               
+            </ul>
+        </nav>
+    </center>
+      <center>
+    
+    </center>
+     <div class="dropdown">
+        <ul class="dropdown-ul">
+            <li><a href="tak-core.html">Core & Edge Switches</a></li>
+            <li><a href="#">Firewall</a></li>
+            <li><a href="#">DC Swithces</a></li>
+            <li><a href="#">RiverBed</a></li>
+        </ul>
+    </div>    
+
+     <table>
+        
+        <th colspan="3"><h3 >Core & Edge Switches</h3></th>
+        </tr>
+    <tr>
+        <th>Branch Name</th>
+        <th>Core Name</th>
+        <th>IP Address</th>
+        
+    </tr>
+    <div>
+    <tr id="even">
+        <td rowspan="2">Rayyan (RAY)</td>
+        <td>RAY-Core1</td>
+        <td>192.168.104.1 (10.50.2.1)</td>
+        
+       
+       
+      <tr id="even">
+        <td>RAY-Core2</td>
+        <td>192.168.104.2 (10.50.2.2)</td>
+        
+        <tr><th class="space" colspan="4"></th></tr>
+        
+      </tr>
+     <th colspan="3"><h3>Edge Switches & IPs</h3></th>
+     <tr id="access">
+        <td>Floor</td>
+        <td>Zone</td>
+        <td>IP Address</td>
+        <tr>
+    <tr>
+        <td rowspan="2">B1</td>
+        <td>Zone B </td>
+        <td>192.168.104.12</td>
+    </tr>  
+     <tr>
+        
+        <td>Zone C</td>
+        <td>192.168.104.13</td>
+    </tr>
+    <tr><th class="space" colspan="4"></th></tr>
+    <tr>
+        
+        <td rowspan="5">LG</td>
+        <td>Zone A </td>
+        <td>192.168.104.20</td>
+    </tr>  
+     <tr>
+        <td>Zone A CAB2</td>
+        <td>192.168.104.27</td>
+    </tr> 
+     <tr>
+        <td>Zone B</td>
+        <td>192.168.104.30</td>
+    </tr>
+     <tr>
+        <td>Zone C</td>
+        <td>192.168.104.40</td>
+    </tr>
+     <tr>
+        <td>Zone C CAB2</td>
+        <td>192.168.104.41</td>
+    </tr>
+    <tr><th class="space" colspan="4"></th></tr>
+    <tr>
+        <td rowspan="3">GF</td>
+        <td>Zone A </td>
+        <td>192.168.104.50</td>
+    </tr>  
+     <tr>
+        <td>Zone B</td>
+        <td>192.168.104.60</td>
+    </tr> 
+     <tr>
+        <td>Zone C</td>
+        <td>192.168.104.70</td>
+    </tr>
+     
+    <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+        <td rowspan="4">F1</td>
+        <td>Zone A CAB1</td>
+        <td>192.168.104.80</td>
+    </tr>  
+    <tr>
+        <td>Zone A CAB2</td>
+        <td>192.168.104.88</td>
+    </tr> 
+     <tr>
+        <td>Zone B</td>
+        <td>192.168.104.90</td>
+    </tr> 
+     <tr>
+        <td>Zone C</td>
+        <td>192.168.104.100</td>
+    </tr>  
+     
+    <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+        <td rowspan="3">F2</td>
+        <td>Zone A </td>
+        <td>192.168.104.110</td>
+    </tr>  
+     <tr>
+        <td>Zone B</td>
+        <td>192.168.104.120</td>
+    </tr>
+    <tr>
+        <td>Zone C</td>
+        <td>192.168.104.130</td>
+    </tr> 
+    <tr><th class="space" colspan="4"></th></tr>
+       <tr>
+        <td rowspan="4">F3</td>
+        <td>Zone A </td>
+        <td>192.168.104.140</td>
+    </tr>  
+     <tr>
+        <td>Zone B</td>
+        <td>192.168.104.150</td>
+     </tr>
+     <tr>
+        <td>Zone C</td>
+        <td>192.168.104.160</td>
+     </tr>
+     <tr>
+        <td>Zone C CAB2</td>
+        <td>192.168.104.166</td>
+     </tr> 
+     <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+        <td rowspan="3">OBG Building</td>
+        <td>Basement </td>
+        <td>192.168.104.170</td>
+    </tr>  
+     <tr>
+        <td>OBG F1</td>
+        <td>192.168.104.175</td>
+     </tr> 
+      <tr>
+        <td>OBG F2</td>
+        <td>192.168.104.180</td>
+     </tr> 
+     <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+        <td rowspan="2">Pedia Building</td>
+        <td>Pedia GF</td>
+        <td>192.168.104.185</td>
+     </tr> 
+        <td>Pedia F2</td>
+        <td>192.168.104.190</td>
+     <tr><th class="space" colspan="4"></th></tr>
+     </tr>
+     <tr>
+        <td rowspan="1">Physio Building</td>
+        <td>Physio Building</td>
+        <td>192.168.104.200</td>
+        <tr><th class="space" colspan="4"></th></tr>
+     </tr>
+     <tr>
+        <td rowspan="5">Expansion Building</td>
+        <td>Expansion GF</td>
+        <td>192.168.104.191</td>
+     </tr>
+    <tr>
+        <td>Expansion F1</td>
+        <td>192.168.104.192</td>
+    </tr>
+     <tr>
+        <td>Expansion F2</td>
+        <td>192.168.104.193</td>
+     </tr>
+     <tr>
+        <td>Expansion F3</td>
+        <td>192.168.104.194</td>
+     </tr>
+      <tr>
+        <td>Expansion F4</td>
+        <td>192.168.104.195</td>
+     </tr>
+     <tr><th class="space" colspan="4"></th></tr>
+    </div>
+    <table>
+</body>
+</html>

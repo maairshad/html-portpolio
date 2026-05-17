@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Paloalto</title>
+    <style>
+    body{
+        background-color: bisque;
+        padding-left: 20px;
+    }
+    h2{
+        float: left;                    
+        transition: all 0.5s linear;
+        transform: skew(-20deg); 
+        font-family: Garamond;  
+       
+
+    }   
+    h2 a{
+        text-decoration: none; 
+    }
+
+    h2:hover{
+        background-color: #8984e3;
+        color: white;
+    }
+    h2:first-child{
+        border-radius: 8px 8px 8px 8px;
+    } 
+    h1{
+        background-color: blueviolet;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border-radius: 9px;
+        color: white;    
+        
+    }   
+    table, th, td{
+        padding: 5px;
+        border: 2px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        
+                
+    }
+    td{
+       font-style: oblique;
+       padding-left: 20px;
+       font-size: 20px;
+   }
+               
+        
+    th{
+        padding: 15px;
+        background-color: aqua;
+        
+    } 
+
+    nav{
+    
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 25px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+   
+   .home{
+       background-color: blue;
+
+       } 
+    #even{
+        background-color: lightgrey;
+    }
+    #odd{
+        background-color:darkkhaki;
+    }    
+    .fw{
+        width: 100%;
+        background-color:#2c3e50 ;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+        
+        
+    } 
+    .fw-ul{
+        pad: 0;
+        list-style-type: none;
+        display: flex;
+        
+    }
+    .fw-ul>li{
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+    .fw-ul>li>a{
+        color: white;
+        text-decoration: none;
+    }
+</style>
+<body>
+
+    <center>
+        <h1>Cloud Solution IP Address</h1>
+        </center>
+        <center>
+        <nav>
+            <ul>
+                <li class="home"><a href="index.html">Home</a></li>
+                <li><a href="coreswitch.html">Core SWs</a></li>
+                <li><a href="aggreation.html">Aggreation SWs</a></li>
+                <li><a href="serverfarm.html">Server Farm SWs</a></li>
+                <li><a href="paloalto.html">Firewall</a></li>
+                <li><a href="riverbed.html">Riverbed</a></li>
+                <li><a href="f5.html">F5</a></li>
+                <li><a href="controller.html">Wireless Controller</a></li>
+                <li><a href="edgeswitch.html">Edge SWs</a></li>
+         
+            </ul>
+        </nav>
+    </center>
+    
+   <div class="fw">
+    <ul class="fw-ul">
+        <li class=""><a href="tak-fw.html">TAK</a></li>
+        <li><a href="oly-fw.html">OLY</a></li>
+        <li><a href="ray-fw.html">RAY</a></li>
+        <li><a href="swd-fw.html">SWD</a></li>
+        <li><a href="qas-fw.html">QAS</a></li>
+        <li><a href="bah-fw.html">BAH</a></li>
+        <li><a href="dxb-fw.html">DXB</a></li>
+        <li><a href="gdr-fw.html">GDR</a></li>
+        <li><a href="nrjs-fw.html">NRJ</a></li>
+        <li><a href="khj-fw.html">KHJ</a></li>
+        <li><a href="kbr-fw.html">KBR</a></li>
+        <li><a href="gjed-fw.html">GJED</a></li>
+        <li><a href="muh-fw.html">MUHS</a></li>
+        <li><a href="cs-fw.html">CS</a></li>
+        <li><a href="cs2-fw.html">CS2</a></li>
+        <li><a href="dq-fw.html">DQ</a></li>
+        <li><a href="tsy-fw.html">TSY</a></li>
+        <li><a href="shf-fw.html">SHF</a></li>
+        <li><a href="mtak-fw.html">MTAK</a></li>
+        <li><a href="ham-fw.html">HAM</a></li>
+
+    </ul>
+   </div>
+   
+    
+    <table>
+    <tr>
+        <th colspan="4">Cloud Solution-Firewall</th>
+    </tr>
+    <tr>
+        <th>Branch</th>
+        <th>Name</th>
+        <th>IP Address</th>
+        <th>Mode</th>
+      
+    <tr id="even">
+        <td rowspan="2">Cloud Solution</td>
+        <td>DC</td>
+        <td>192.168.120.234</td>
+        <td>Active</td>
+    </tr>   
+    <tr id="even">
+        <td>DC</td>
+        <td>192.168.120.235</td>
+        <td>Passive</td>
+       
+   
+    </table>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Takhassusi Edge Switches</title>
+    
+</head>
+<style>
+   body{
+    background-color: bisque;
+
+   }
+   h1{
+    background-color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 9px;
+    color: white;
+   }
+    nav{
+    
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 25px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+    .home{
+        background-color: blue;
+    }
+    table, th, td{
+        padding: 5px;
+        border: 2px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        font-size: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        font-weight: 600;
+        text-align: center;       
+    }
+    td{
+        font-style: oblique;
+        padding-left: 10px;
+    }           
+    th{
+        padding: 8px;
+        background-color: aqua;
+        font-family: Garamond; 
+    }
+    .space{
+        background-color: brown;
+        border: solid 1px;
+    }
+     
+    </style>
+</head>
+<body>
+    
+    <center>
+    <h1>Takhassusi Edge Switches</h1>
+    </center>
+    <center>
+    <nav>
+        <ul>
+            <li class="home"><a href="index.html">Home</a></li>
+            <li><a href="coreswitch.html">Core SWs</a></li>
+            <li><a href="aggreation.html">Aggreation SWs</a></li>
+            <li><a href="serverfarm.html">Server Farm SWs</a></li>
+            <li><a href="paloalto.html">Paloalto</a></li>
+            <li><a href="riverbed.html">Riverbed</a></li>
+            <li><a href="f5.html">F5</a></li>
+            <li><a href="controller.html">Wireless Controller</a></li>
+            <li><a href="edgeswitch.html">Edge SWs</a></li>
+         
+        </ul>
+    </nav>
+</center>
+
+    <table>
+        <tr>
+            <th colspan="4">Takhassusi Edge Switches & IP address</th>
+        </tr>
+
+        <tr>
+            <th>Level</th>
+            <th>Zone</th>
+            <th>IP Address</th>
+       </tr>
+       <tr>
+        <td rowspan="2">Basement 2</td>
+        <td>Rack Left</td>
+        <td>192.168.105.11</td>
+       </tr>
+       <tr>
+        
+        <td>Rack Right</td>
+        <td>192.168.105.12</td>
+       </tr>
+       
+        <tr>
+             <!--basement 2 completed 2 IDF room -->
+        <th class="space" colspan="3"></th>
+        </tr>
+        <td rowspan="3">Basement 1</td>
+        <td>Zone A</td>
+        <td>192.168.105.20</td>
+       </tr>
+       <tr>
+        <td>Zone B</td>
+        <td>192.168.105.30</td>
+       </tr>
+       <tr>
+        <td>Zone C</td>
+        <td>192.168.105.40</td>
+       </tr>
+       <!--basement 1 completed 3 IDF room -->
+       <tr>
+        <th class="space" colspan="3"></th>
+       </tr>
+       <tr>
+        <td rowspan="4">Ground Floor</td>
+        <td>Zone A</td>
+        <td>192.168.105.50</td>
+       </tr>
+       <tr>
+        
+        <td>Zone B</td>
+        <td>192.168.105.60</td>
+       </tr>
+       <tr>
+        
+        <td>Zone C</td>
+        <td>192.168.105.70</td>
+       </tr>
+       <tr>
+        <td>Zone D</td>
+        <td>192.168.105.80</td>
+       </tr>
+       <tr>
+        <th class="space" colspan="3"></th>
+       </tr>
+        <!--Ground Floor completed 4 IDF room -->
+        
+           <tr>
+            <td rowspan="4">First (F1) Floor</td>
+            <td>Zone A</td>
+            <td>192.168.105.90</td>
+           </tr>
+           <tr>
+            
+            <td>Zone B</td>
+            <td>192.168.105.100</td>
+           </tr>
+           <tr>
+           <td>Zone C</td>
+            <td>192.168.105.110</td>
+           </tr>
+           <tr>
+            <td>Zone D</td>
+             <td>192.168.105.115</td>
+            </tr>
+           <tr>
+            <th class="space" colspan="3"></th>
+           </tr>
+         <!--first Floor completed 4IDF room -->  
+         <tr>
+            <td rowspan="2">Second Floor (F2)</td>
+            <td>Zone A</td>
+            <td>192.168.106.120</td>
+         </tr>
+         <tr>
+            <td>Zone B</td>
+            <td>192.168.105.130</td>
+         </tr> 
+         <tr>
+            <th class="space" colspan="3"></th>
+           </tr>
+          <!--second Floor completed 2 IDF room -->   
+         <tr>
+            <td rowspan="2">Third Floor (F3)</td>
+            <td>Zone A</td>
+            <td>192.168.105.140</td>
+         </tr> 
+         <tr>
+            <td>Zone B</td>
+            <td>192.168.105.150</td>
+         </tr>
+         <tr>
+            <th class="space" colspan="3"></th>
+           </tr>
+         <!--Third Floor completed 2 IDF room -->   
+         <tr>
+            <td rowspan="2">Roof top</td>
+            <td>stack 1</td>
+            <td>192.168.105.170</td>
+         </tr> 
+         <tr>
+            <td>Stack 2</td>
+            <td>192.168.105.171</td>
+         </tr> 
+         <tr>
+            <th class="space" colspan="3"></th>
+        </tr>
+        <tr>
+            <td rowspan="2">Derma Building</td>
+            <td>Ground Floor</td>
+            <td>192.168.105.185</td>
+        </tr>
+        <tr>
+            <td>First floor</td>
+            <td>192.168.105.190</td>
+        </tr>
+    </table>
+</table>
+   
+</body>

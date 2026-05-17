@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Olaya</title>
+    <style>
+    body{
+        background-color: bisque;
+    }
+    h2{
+    background-color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 9px;
+    color: white;
+   }
+    nav{
+    
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 15px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+    .home{
+        background-color: blue;
+
+    }
+    
+    table, th, td{
+        padding: 5px;
+        border: 3px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        font-size: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        font-weight: 600;
+        text-align: center;    
+    }
+     
+    td{
+        font-style: oblique;
+        padding-left: 10px;
+    }           
+    th{
+        padding: 8px;
+        background-color: aquamarine;
+        font-family: Garamond; 
+                             
+    }
+    
+    #access{
+       
+        font-size: 100px;
+    }
+    .space{
+      background-color: brown;
+      border: solid 1px;
+      
+    }
+     
+   
+    .dropdown{
+        width: 100%;
+        background-color: darkgreen;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+        border-radius: 8px;
+      
+    }
+    .dropdown-ul {
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+       
+    }
+    .dropdown-ul>li{
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .dropdown-ul>li>a{
+        color: white;
+        text-decoration: none;
+    }
+    #even{
+            background-color: darkcyan;
+    
+    }        
+    
+    </style>
+</head>
+<body>
+    <center>
+    <h2>Olaya Network Applience</h2>
+    </center>
+ <center>
+        <nav>
+            <ul>
+                <li class="home"><a href="index.html">Home</a></li>
+                <li><a href="tak.html">TAK</a></li>
+                <li><a href="oly.html">OLY</a></li>
+                <li><a href="ryn.html">RYN</a></li>
+                <li><a href="swd.html">SWD</a></li>
+                <li><a href="kbr.html">KBR</a></li>
+                <li><a href="qas.html">QAS</a></li>
+                <li><a href="cs.html">CS</a></li>
+                <li><a href="cs2.html">CS2</a></li>
+                <li><a href="sawh.html">SAWH</a></li>
+                <li><a href="bah.html">BAH</a></li>
+                <li><a href="dxb.html">DXB</a></li>
+                <li><a href="nrjs.html">NRJS</a></li>
+                <li><a href="gdr.html">GDR</a></li>
+                <li><a href="dq.html">DQ</a></li>
+                <li><a href="tsy.html">TSY</a></li>
+                <li><a href="Jed-Fah.html">Jed-Fah</a></li>
+                <li><a href="shf.html">SHF</a></li>
+                <li><a href="mtak.html">MTAK</a></li>
+                <li><a href="KHJ.html">KHJ</a></li>
+                <li><a href="ham.html">HAM</a></li>
+                <li><a href="Jed-Muh.html">Jed-Moh</a></li>
+               
+            </ul>
+        </nav>
+    </center>
+   
+     <div class="dropdown">
+        <ul class="dropdown-ul">
+            <li><a href="oly-na.html">Core & Edge Switches</a></li>
+            <li><a href="#">Firewall</a></li>
+            <li><a href="#">DC Swithces</a></li>
+            <li><a href="#">RiverBed</a></li>
+        </ul>
+    </div>   
+     <table>
+        
+        <th colspan="3"><h3 >Core Switches and IP Address</h3></th>
+        </tr>
+    <tr>
+        <th>Branch Name</th>
+        <th>Core Name</th>
+        <th>IP Address</th>
+        
+    </tr>
+    <div>
+    <tr id="even">
+        <td rowspan="2">Olaya (OLY)</td>
+        <td>OLY-Core1</td>
+        <td>192.168.100.253</td>
+       
+      <tr id="even">
+        <td>OLY-Core2</td>
+        <td>192.168.100.254</td>
+        
+        <tr><th class="space" colspan="4"></th></tr>
+        
+      </tr>
+     <th colspan="3"><h3>Access Switches & IPs</h3></th>
+     <tr id="access">
+        <td rowspan="14">HMC-1</td>
+        <td>Basement</td>
+        <td>192.168.100.15</td>
+        <tr>
+    <tr>
+        
+        <td>Ground</td>
+        <td>192.168.100.14</td>
+    </tr>  
+     <tr>
+        
+        <td>Floor-1</td>
+        <td>192.168.100.17</td>
+    </tr>
+    <tr>
+        
+        <td>Floor-2</td>
+        <td>192.168.100.18</td>
+    </tr>
+    <tr>
+        
+        <td>Floor-3</td>
+        <td>192.168.100.19</td>
+    </tr>
+    
+    <tr>
+        
+        <td>Floor-4</td>
+        <td>192.168.100.20</td>
+    </tr>
+    <tr>
+        
+        <td>Floor-5</td>
+        <td>192.168.100.21</td>
+    </tr>
+    <tr>
+        
+        <td>Floor-6</td>
+        <td>192.168.100.22</td>
+    </tr>
+    <tr>
+        
+        <td>Floor-7</td>
+        <td>192.168.100.23</td>
+    </tr>
+    <tr>
+        
+        <td>Floor-8</td>
+        <td>192.168.100.24</td>
+    </tr>
+    <tr>
+       
+        <td>Floor-9</td>
+        <td>192.168.100.25</td>
+    </tr>
+    <tr>
+        
+        <td>Floor-10</td>
+        <td>192.168.100.26</td>
+    </tr>
+    <tr>     
+        <td>Pharmacy</td>
+        <td>192.168.100.26</td>
+    </tr>
+    <tr><th class="space" colspan="4"></th></tr>
+    <tr>
+         <tr id="access">
+        <td rowspan="12">HMC-2</td>
+        <td>Floor-1</td>
+        <td>192.168.100.31</td>
+        <tr>
+    <tr>
+    <tr>     
+        <td>Floor-2</td>
+        <td>192.168.100.32</td>
+    </tr>
+    <tr>     
+        <td>Floor-3</td>
+        <td>192.168.100.33</td>
+    </tr>
+    <tr>     
+        <td>Floor-4</td>
+        <td>192.168.100.34</td>
+    </tr>
+    <tr>     
+        <td>Floor-5</td>
+        <td>192.168.100.35</td>
+    </tr>
+    <tr>     
+        <td>Floor-6</td>
+        <td>192.168.100.36</td>
+    </tr>
+    <tr>     
+        <td>Floor-7</td>
+        <td>192.168.100.37</td>
+    </tr>
+    <tr>     
+        <td>Floor-8</td>
+        <td>192.168.100.38</td>
+    </tr>
+    <tr>     
+        <td>Floor-9</td>
+        <td>192.168.100.39</td>
+    </tr>
+    <tr>     
+        <td>Floor-10</td>
+        <td>192.168.100.44</td>
+    </tr>    
+    <tr><th class="space" colspan="4"></th></tr>
+    <tr>
+         <tr id="access">
+        <td rowspan="3">HMC-3</td>
+        <td>Floor-1</td>
+        <td>192.168.100.41</td>
+        <tr>
+    </tr>
+    <tr>     
+        <td>Floor-2</td>
+        <td>192.168.100.42</td>
+    </tr>   
+    <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+         <tr id="access">
+        <td rowspan="3">HMC-4</td>
+        <td>Mezannine</td>
+        <td>192.168.100.48</td>
+        <tr>
+    </tr>
+    <tr>     
+        <td>Mezannine</td>
+        <td>192.168.100.49</td>
+    </tr> 
+    <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+         <tr id="access">
+        <td rowspan="3">HMC-5</td>
+        <td>GF</td>
+        <td>192.168.100.50</td>
+        <tr>
+    </tr>
+    <tr>     
+        <td>F1</td>
+        <td>192.168.100.51</td>
+    </tr>  
+     <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+         <tr id="access">
+        <td rowspan="4">IVF</td>
+        <td>F2</td>
+        <td>192.168.100.62</td>
+        <tr>
+    </tr>
+    <tr>     
+        <td>F4</td>
+        <td>192.168.100.63</td>
+    </tr>  
+    <tr>     
+        <td>F5</td>
+        <td>192.168.100.65</td>
+    </tr>
+     <tr><th class="space" colspan="4"></th></tr>
+    <tr>
+         <tr id="access">
+        <td rowspan="5">Derma</td>
+        <td>F1</td>
+        <td>192.168.100.68</td>
+        <tr>
+    </tr>
+    <tr>     
+        <td>F3</td>
+        <td>192.168.100.69</td>
+    </tr>  
+    <tr>     
+        <td rowspan="2">F5</td>
+        <td>192.168.100.65</td>
+     <tr>  
+        <td>192.168.100.67</td>
+    </tr> 
+     <tr><th class="space" colspan="4"></th></tr>
+      <tr>
+        <tr id="access">
+        <td rowspan="9">Maternity</td>
+        <td>Mezannine</td>
+        <td>192.168.100.75</td>
+        <tr>
+    </tr>
+    <tr>     
+        <td rowspan="3">F1</td>
+        <td>192.168.100.74</td>
+     </tr>   
+     <tr>
+        <td>192.168.100.77</td>
+    </tr>  
+    <tr>  
+        <td>192.168.100.78</td>
+    </tr>  
+     <tr>
+        <td rowspan="2">F2</td>
+        <td>192.168.100.79</td>
+     </tr>
+     <tr>
+        <td>192.168.100.80</td>
+     </tr>
+     <tr>     
+        <td>F3</td>
+        <td>192.168.100.76</td>
+     </tr>
+     <tr>     
+        <td>F5</td>
+        <td>192.168.100.84</td>
+     </tr>
+     <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+        <td rowspan="5">Ortho / Surgery</td>
+        <td rowspan="2">Mezannine</td>
+        <td>192.168.100.89</td>
+     </tr>
+     <tr>
+        <td>192.168.100.189</td>
+     </tr>
+     <tr>
+        <td>F3</td>
+        <td>192.168.100.93</td>
+     </tr>
+     <tr>
+        <td rowspan="2">F5</td>
+        <td>192.168.100.96</td>
+     </tr>
+     <tr>
+        <td>192.168.100.196</td>
+     </tr>
+     <tr><th class="space" colspan="4"></th></tr>
+     <tr>
+        <td rowspan="20">Corperate</td>
+        <td rowspan="7">F1</td>
+        <td>192.168.100.100</td>
+     </tr>
+     <tr>
+        <td>192.168.100.102</td>
+     </tr>
+     <tr>
+        <td>192.168.100.114</td>
+     </tr>
+     <tr>
+        <td>192.168.100.117</td>
+     </tr>
+     <tr>
+        <td>192.168.100.127</td>
+     </tr>
+     <tr>
+        <td>192.168.100.128</td>
+     </tr>
+     <tr>
+        <td>192.168.100.118</td>
+     </tr>
+     <tr>
+        <td rowspan="2">F2</td>
+        <td>192.168.100.101</td>
+     </tr>
+     <tr>
+        <td>192.168.100.121</td>
+     </tr>
+     <tr>
+        <td rowspan="4">F3</td>
+        <td>192.168.100.106</td>
+     </tr>
+     <tr>
+        <td>192.168.100.121</td>
+     </tr>
+     <tr>
+        <td>192.168.100.107</td>
+     </tr>
+     <tr>
+        <td>192.168.100.124</td>
+     </tr>
+     <tr>
+        <td rowspan="4">F4</td>
+        <td>192.168.100.110</td>
+     </tr>
+     <tr>
+        <td>192.168.100.119</td>
+     </tr>
+     <tr>
+        <td>192.168.100.120</td>
+     </tr>
+     <tr>
+        <td>192.168.100.122</td>
+     </tr>
+     <tr>
+        <td rowspan="3">F5</td>
+        <td>192.168.100.114</td>
+     </tr>
+     <tr>
+        <td>192.168.100.116</td>
+     </tr>
+     <tr>
+        <td>192.168.100.126</td>
+     </tr>
+
+        

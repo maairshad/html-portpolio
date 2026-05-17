@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Sahafa Edge Switches</title>
+    
+</head>
+<style>
+   body{
+   background-color: #A7E6FF;
+
+   }
+   h1{
+    background-color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 9px;
+    color: white;
+   }
+    nav{
+    
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 25px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+    .home{
+        background-color: blue;
+    }
+    table, th, td{
+        padding: 5px;
+        border: 2px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        font-size: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        font-weight: 600;
+        text-align: center;       
+    }
+    td{
+        font-style: oblique;
+        padding-left: 10px;
+    }           
+    th{
+        padding: 8px;
+        font-family: Garamond; 
+        background-color: aqua;
+            
+    }
+    .space{
+        background-color: brown;
+        border: solid 1px;
+    } 
+    th.space1{
+        background-color: black;
+        
+       
+    }
+
+    
+    </style>
+</head>
+<body>
+    
+    <center>
+    <h1>Sahafa Edge Switches</h1>
+    </center>
+    <center>
+    <nav>
+        <ul>
+            <li class="home"><a href="index.html">Home</a></li>
+            <li><a href="coreswitch.html">Core SWs</a></li>
+            <li><a href="aggreation.html">Aggreation SWs</a></li>
+            <li><a href="serverfarm.html">Server Farm SWs</a></li>
+            <li><a href="paloalto.html">Paloalto</a></li>
+            <li><a href="riverbed.html">Riverbed</a></li>
+            <li><a href="f5.html">F5</a></li>
+            <li><a href="controller.html">Wireless Controller</a></li>
+            <li><a href="edgeswitch.html">Edge SWs</a></li>
+         
+        </ul>
+    </nav>
+</center>
+<table>
+ <tr>   
+    <tr>
+        <th colspan="8">Shafa Edge Switches & IP address </th>
+    </tr>
+    <th>Level</th>
+    <th>Zone Name</th>
+    <th>Zone Number</th>
+    <th>Rack #</th>
+    <th>Num of SW</th>
+    <th>Host Name</th>
+    <th>IP address</th>
+    <th>AGG-Port</th>
+</tr>  
+
+<tr>
+    <td rowspan="3">Basement 4 (B4)</td>
+    <td>ZA</td>
+    <td>ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B4ZA1R1-40</td>
+    <td>192.168.98.40</td>
+    <td>Agg1 1/30</td>
+   
+</tr>
+<tr>
+    
+    <td>ZB</td>
+    <td>ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B4ZB2R1-41</td>
+    <td>192.168.98.41</td>
+    <td>Agg1 1/30</td>
+</tr>
+<tr>
+    
+    <td>ZC</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B4ZC2R1-42</td>
+    <td>192.168.98.42</td>
+    <td></td>
+
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--basement 4 cobpleted total 3 IDF and 3 cabinets-->
+<tr>
+    <td rowspan="14">Basement 3 (B3)</td>
+    <td rowspan="6">ZA</td>
+    <td>ZA1-1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZA1-1-44</td>
+    <td>192.168.98.44</td>
+    <td></td>
+   
+</tr>
+<tr>   
+    
+    <td>ZA1-2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZA1-2-45</td>
+    <td>192.168.98.45</td>
+    <td></td>
+</tr>
+<tr>   
+   
+    <td>ZA1-3</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZA1-3-46</td>
+    <td>192.168.98.46</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZA1-4</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZA1-4-47</td>
+    <td>192.168.98.47</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZA2-1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZA2-1-48</td>
+    <td>192.168.98.48</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZA2-2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZA2-2-49</td>
+    <td>192.168.98.49</td>
+    <td></td>
+</tr>
+<tr>   
+    <td rowspan="2">ZB</td>
+    <td>ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZB1-50</td>
+    <td>192.168.98.50</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B3ZB2-51</td>
+    <td>192.168.98.51</td>
+    <td></td>
+</tr>
+<tr>   
+    <td rowspan="6">ZC</td>
+    <td>ZC1-1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SFH-B3ZC1-1-52</td>
+    <td>192.168.98.52</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZC1-2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SFH-B3ZC1-2-53</td>
+    <td>192.168.98.53</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZC1-3</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SFH-B3ZC1-3-54</td>
+    <td>192.168.98.54</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZC2-1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SFH-B3ZC2-1-55</td>
+    <td>192.168.98.55</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZC2-2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SFH-B3ZC2-2-56</td>
+    <td>192.168.98.56</td>
+    <td></td>
+</tr>
+<tr>   
+    
+    <td>ZC2-3</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SFH-B3ZC2-3-57</td>
+    <td>192.168.98.57</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--basement 3 cobpleted total 14 IDF and 14 cabinets-->
+<tr> 
+    <td rowspan="3">Basement 02 (B2)</td>  
+    <td>ZA</td>
+    <td>ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B2ZA1-60</td>
+    <td>192.168.98.60</td>
+    <td></td>
+</tr>
+<tr>   
+    <td>ZB</td>
+    <td>ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B2ZB2-61</td>
+    <td>192.168.98.61</td>
+    <td></td>
+</tr>
+<tr>   
+    <td>ZC</td>
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B2ZC2-62</td>
+    <td>192.168.98.62</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--basement 02 cobpleted total 3 IDF Rooms and 3 cabinets-->
+<tr> 
+    <td rowspan="12">Basement 01 (B1)</td>  
+    <td rowspan="4">ZA</td>
+    <td>ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZA1-66</td>
+    <td>192.168.98.66</td>
+    <td></td>
+</tr>
+<tr> 
+     <td>ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZA1R1-1-73</td>
+    <td>192.168.98.73</td>
+    <td></td>
+</tr>
+<tr> 
+     
+    
+    <td>ZA1</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-B1ZA1R2-1-74</td>
+    <td>192.168.98.74</td>
+    <td></td>
+</tr>
+<tr> 
+     
+    
+    <td>ZA1</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-B1ZA2R1-67</td>
+    <td>192.168.98.67</td>
+    <td></td>
+</tr>
+<tr>  
+    <td rowspan="4">ZB</td>
+    <td>ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZB1-PARKING-63</td>
+    <td>192.168.98.63</td>
+    <td></td>
+</tr>
+<tr>  
+    
+    <td>ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZB2R1-1-68</td>
+    <td>192.168.98.68</td>
+    <td></td>
+</tr>
+<tr>  
+    
+    <td>ZB2</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-B1ZB2R2-1-69</td>
+    <td>192.168.98.69</td>
+    <td></td>
+</tr>
+<tr>  
+    
+    <td>ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B2ZB2R3-1-70</td>
+    <td>192.168.98.70</td>
+    <td></td>
+</tr>
+<tr>  
+    <td rowspan="4">ZC</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZC1-72</td>
+    <td>192.168.98.72</td>
+    <td></td>
+</tr>
+<tr>  
+    
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZC2R1-2-64</td>
+    <td>192.168.98.64</td>
+    <td></td>
+</tr>
+<tr>  
+   
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZC2R2-2-65</td>
+    <td>192.168.98.65</td>
+    <td></td>
+</tr>
+<tr>  
+    
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-B1ZC2-75</td>
+    <td>192.168.98.75</td>
+    <td></td>
+</tr>
+<!--basement 01 cobpleted total 12 IDF Rooms -->
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<tr>
+    <td rowspan="10">Ground Floor (GF)</td>
+    <td rowspan="3">ZA</td>
+    <td>ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-GFZA1-77</td>
+    <td>192.168.98.77</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>ZA1</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-GFZA1R2-78</td>
+    <td>192.168.98.78</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>ZA1</td>
+    <td>Rack # 3</td>
+    <td></td>
+    <td>SHF-GFZA1R3-79</td>
+    <td>192.168.98.79</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td rowspan="3">ZB</td>
+    <td>ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-GFZB-80</td>
+    <td>192.168.98.80</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>ZB2</td>
+    <td>Rack # 3</td>
+    <td></td>
+    <td>SHF-GFZB2R3-81</td>
+    <td>192.168.98.81</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>ZB2</td>
+    <td>Rack # 3</td>
+    <td></td>
+    <td>SHF-GFZB-83</td>
+    <td>192.168.98.83</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td rowspan="4">ZC</td>
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-GFZC2R1-84</td>
+    <td>192.168.98.84</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZC2</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-GFZC2R2-85</td>
+    <td>192.168.98.85</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZC2</td>
+    <td></td>
+    <td></td>
+    <td>SHF-GFZC-86</td>
+    <td>192.168.98.86</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZC2</td>
+    <td></td>
+    <td></td>
+    <td>SHF-GFZCR2-87</td>
+    <td>192.168.98.87</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--Grounf Floor  completed-->
+<tr>
+    <td rowspan="8">First Floor (F1)</td>
+    <td rowspan="2">ZA</td>
+    <td>ZA2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-1FZA2R1-89</td>
+    <td>192.168.98.89</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZA2</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-1FZA2-90</td>
+    <td>192.168.98.90</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="3">ZB</td>
+    <td>ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-1FZB1R1-91</td>
+    <td>192.168.98.91</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-1FZB2R1-92</td>
+    <td>192.168.98.92</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZB2</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-1FZB2R2-93</td>
+    <td>192.168.98.93</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="3">ZC</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-1FZC1R1-94</td>
+    <td>192.168.98.94</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-1FZC2R1-95</td>
+    <td>192.168.98.95</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZC2</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-1FZC2R2-96</td>
+    <td>192.168.98.96</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--first Floor Floor  completed-->
+<tr>
+    <td rowspan="11">Second Floor (F2)</td>
+    <td rowspan="4">ZA</td>
+    <td rowspan="2">ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-2FZA1R1-97</td>
+    <td>192.168.98.97</td>
+    <td></td>
+   
+</tr>
+<tr>
+    
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-2FZA1R2-98</td>
+    <td>192.168.98.98</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="2">ZA2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-2FZA2R1-99</td>
+    <td>192.168.98.99</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-2FZA2R2-100</td>
+    <td>192.168.98.100</td>
+    <td></td>
+</tr> 
+<tr>
+    <td rowspan="4">ZB</td>
+    <td rowspan="2">ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-2FZB1R1-101</td>
+    <td>192.168.98.101</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-2FZB1R2-102</td>
+    <td>192.168.98.102</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td rowspan="2">ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-2FZB2R1-103</td>
+    <td>192.168.98.103</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-2FZB2R2-104</td>
+    <td>192.168.98.104</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="3">ZC</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-2FZC1R1-105</td>
+    <td>192.168.98.105</td>
+    <td></td>
+</tr>
+<tr> <td rowspan="2">ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-2FZC2R1-106</td>
+    <td>192.168.98.106</td>
+    <td></td>
+</tr>
+<tr> 
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-2FZC2R2-107</td>
+    <td>192.168.98.107</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+    
+</tr>
+<tr>
+<!--second Floor Floor  completed-->
+<tr>
+<tr><td rowspan="14">Third Floor (F3)</td>
+    <td rowspan="5">ZA</td>
+    <td rowspan="2">ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-3FZA1R1-110</td>
+    <td>192.168.98.110</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-3FZA1R2-111</td>
+    <td>192.168.98.111</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="3">ZA2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-3FZA2R1-112</td>
+    <td>192.168.98.112</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-3FZA2R2-113</td>
+    <td>192.168.98.113</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # 3</td>
+    <td></td>
+    <td>SHF-3FZA2R3-114</td>
+    <td>192.168.98.114</td>
+    <td></td>
+</tr>
+<tr>
+<tr>
+    <td rowspan="5">ZB</td>
+    <td rowspan="2">ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-3FZB1R1-115</td>
+    <td>192.168.98.115</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-3FZB1R2-116</td>
+    <td>192.168.98.116</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="3">ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-3FZB2R1-117</td>
+    <td>192.168.98.117</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-3FZB2R2-118</td>
+    <td>192.168.98.118</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-3FZB2R3-119</td>
+    <td>192.168.98.119</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="3">ZC</td>
+    <td rowspan="3">ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-3FZC2-1-R1-120</td>
+    <td>192.168.98.120</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-3FZC2-1-R2-121</td>
+    <td>192.168.98.121</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-3FZC2-2-R2-122</td>
+    <td>192.168.98.122</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<tr> 
+    <td rowspan="14">4th Floor  (F4)</td>  
+    <td rowspan="5">ZA</td>
+    <td rowspan="2">ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-4FZA1R1-123</td>
+    <td>192.168.98.123</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-4FZA1R2-124</td>
+    <td>192.168.98.124</td>
+    <td></td> 
+</tr>
+<tr>
+    
+    <td rowspan="3">ZA2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-4FZA2R1-125</td>
+    <td>192.168.98.124</td>
+    <td></td> 
+</tr>
+<tr></tr>
+    
+    
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-4FZA2R2-126</td>
+    <td>192.168.98.126</td>
+    <td></td> 
+</tr>
+<tr> 
+    <td rowspan="5">ZB</td>
+    <td rowspan="2">ZB1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-4FZB1R1-127</td>
+    <td>SHF-4FZB1R2-127</td>
+    <td></td>
+</tr>
+<tr> 
+   
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-4FZB1R2-128</td>
+    <td>192.168.98.128</td>
+    <td></td>
+</tr>
+<tr> 
+    
+    <td rowspan="3">ZB2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-4FZB2R1-129</td>
+    <td>SHF-4FZB1R2-129</td>
+    <td></td>
+</tr>
+<tr> 
+   
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-4FZB2R2-130</td>
+    <td>192.168.98.130</td>
+    <td></td>
+</tr>
+<tr> 
+   
+    <td>Rack # 3</td>
+    <td></td>
+    <td>SHF-4FZB2R3-142</td>
+    <td>192.168.98.142</td>
+    <td></td>
+</tr>
+<tr> 
+    <td rowspan="4">ZC</td>
+    <td rowspan="2">ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-4FZC1R1-131</td>
+    <td>192.168.98.131</td>
+    <td></td>
+</tr>
+<tr> 
+   
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-4FZC1R2-132</td>
+    <td>192.168.98.132</td>
+    <td></td>
+</tr>
+<tr> 
+    
+    <td rowspan="2">ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-4FZC2R1-133</td>
+    <td>192.168.98.133</td>
+    <td></td>
+</tr>
+<tr> 
+   
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-4FZC2R2-134</td>
+    <td>192.168.98.134</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+ <!--4th Floor Floor  completed-->
+<tr>
+    <td rowspan="10">Fifth Floor (F5)</td>
+    <td rowspan="3">ZA</td>
+    <td rowspan="3">ZA</td>
+    <td>Rack # </td>
+    <td></td>
+    <td>SHF-5FZA2-135</td>
+    <td>192.168.98.135</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # </td>
+    <td></td>
+    <td>SHF-5FZA2R2-136</td>
+    <td>192.168.98.136</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # </td>
+    <td></td>
+    <td>SHF-5FZA2-140</td>
+    <td>192.168.98.140</td>
+    <td></td>
+</tr>
+<tr>
+    <td rowspan="3">ZB</td>
+    <td rowspan="3">ZB</td>
+    <td>Rack # </td>
+    <td></td>
+    <td>SHF-5FZBR2-138</td>
+    <td>192.168.98.138</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Rack # </td>
+    <td></td>
+    <td>SHF-5FZB-MDF-139</td>
+    <td>192.168.98.139</td>
+    <td></td>
+</tr>
+<tr></tr>
+    <td>ZC</td>
+    <td>ZC1</td>
+    <td>Rack # </td>
+    <td></td>
+    <td>SHF-5FZCR1-137</td>
+    <td>192.168.98.137</td>
+    <td></td>
+</tr>
+<tr>
+<tr><td rowspan="2">ZC</td>
+    <td rowspan="2">ZC2</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-5FZC2-141</td>
+    <td>192.168.98.141</td>
+    <td></td>
+</tr>
+<tr>
+    
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-5FZC2-1-143</td>
+    <td>192.168.98.143</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--5th Floor Floor  completed-->
+<tr>
+    <td rowspan="5">6th Floor (F6)</td>
+    <td rowspan="2">ZA</td>
+    <td rowspan="2">ZA</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-6FZA-144</td>
+    <td>192.168.98.144</td>
+    <td></td>
+</tr>
+<tr></tr>
+    <td>ZB</td>
+    <td>ZB</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-6FZB-145</td>
+    <td>192.168.98.145</td>
+    <td></td>
+</tr>
+<tr><td>ZC1</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-6FZC-146</td>
+    <td>192.168.98.146</td>
+    <td></td>
+</tr>
+<tr><td>ZC2</td>
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-6FMedia-147</td>
+    <td>192.168.98.147</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--6th Floor Floor  completed-->
+<tr>
+    <td rowspan="4">7th Floor (F7)</td>
+    <td>ZA</td>
+    <td>ZA</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-7FZA2-R1-148</td>
+    <td>192.168.98.148</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZB</td>
+    <td>ZB</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-7FZB2R1-149</td>
+    <td>192.168.98.149</td>
+    <td></td>
+</tr>
+<tr><td>ZC1</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-7FZC2-1-150</td>
+    <td>192.168.98.150</td>
+    <td></td>
+</tr>
+<tr><td>ZC2</td>
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-7FZC2-1-151</td>
+    <td>192.168.98.151</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--7th Floor Floor  completed-->
+<tr></tr>
+    <td rowspan="4">8th Floor (F8)</td>
+    <td>ZA</td>
+    <td>ZA</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-8FZC2R1-158</td>
+    <td>192.168.98.158</td>
+    <td></td>
+</tr>
+<tr>
+    <td>ZB</td>
+    <td>ZB</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-8FZC2R2-159</td>
+    <td>192.168.98.159</td>
+    <td></td>
+</tr>
+<tr><td>ZC1</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-8FZC1R1-160</td>
+    <td>192.168.98.160</td>
+    <td></td>
+</tr>
+<tr><td>ZC2</td>
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-8FZC1R2-161</td>
+    <td>192.168.98.161</td>
+    <td></td>
+</tr>
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<!--8th Floor Floor  completed-->
+<tr>
+    <td rowspan="9">9th Floor (F9)</td>
+    <td>Tower C</td>
+    <td>ZC</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-9FZC2R1-164</td>
+    <td>192.168.98.164</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Tower C</td>
+    <td>ZC2</td>
+    <td>Rack # 2</td>
+    <td></td>
+    <td>SHF-9FZC2R2-165</td>
+    <td>192.168.98.165</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Tower C</td>
+    <td>ZC1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-9FZC1R1-166</td>
+    <td>192.168.98.166</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Tower C</td>
+    <td>ZC2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-9FZC1R2-167</td>
+    <td>192.168.98.167</td>
+    <td></td>
+    <tr>
+        <th class="space1" colspan="7"></th>
+    </tr>
+    <tr>
+</tr>
+
+    <td>Tower A</td>
+    <td>ZA1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-9FZA1R1-164</td>
+    <td>192.168.99.164</td>
+    <td></td>
+</tr>
+</tr>
+    <td>Tower A</td>
+    <td>ZA2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-9FZA2R1-166</td>
+    <td>192.168.99.166</td>
+    <td></td>
+    </tr>
+
+<tr>
+    <td>Tower A</td>
+    <td>ZA2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-9FZA2R2-167</td>
+    <td>192.168.99.167</td>
+    <td></td>
+   
+</tr>
+<!--9th Floor Floor  completed-->
+<tr>
+    <th class="space" colspan="8"></th>
+</tr>
+<tr>
+    <td rowspan="9">10th Floor (F10)</td>
+    <td>Tower C</td>
+    <td>ZC2R2</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-10FZC2R1-171</td>
+    <td>192.168.98.171</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Tower A</td>
+    <td>ZC2R1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-10FZC2R2-172</td>
+    <td>192.168.98.172</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Tower A</td>
+    <td>ZA1R1</td>
+    <td>Rack # 1</td>
+    <td></td>
+    <td>SHF-10FZC1R1-173</td>
+    <td>192.168.98.173</td>
+    <td></td>
+</tr>
+</table>  
+    
+</body>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Hamra</title>
+    <style>
+    body{
+        background-color: bisque;
+    }
+    h2{
+    background-color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 9px;
+    color: white;
+   }
+    nav{
+    
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+    }
+    nav ul{
+        display: inline-block;
+        list-style: none;
+        
+        
+    }
+    nav ul li{
+        float: left;
+        border-right: 2px solid #eee;
+        background-color: white;
+        padding: 8px 15px;
+        transition: all 0.5s linear;
+        transform: skew(-20deg);
+    }
+    nav ul li:hover{
+        background-color: #8984e3;
+        color: white;
+        }
+    nav ul li:first-child{
+        border-radius: 8px 0 0 8px;
+    }
+    nav ul li:last-child{
+        border-radius: 0 8px 8px 0;
+
+    }
+    a {
+        text-decoration: none;
+        transform: skew(20deg);
+    }
+    .home{
+        background-color: blue;
+
+    }
+    
+    table, th, td{
+        padding: 5px;
+        border: 3px solid;
+        border-collapse: collapse;   
+        margin-left: 15px;
+        font-size: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        font-weight: 600;
+        text-align: center;    
+    }
+     
+    td{
+        font-style: oblique;
+        padding-left: 10px;
+    }           
+    th{
+        padding: 8px;
+        background-color: aquamarine;
+        font-family: Garamond; 
+                             
+    }
+   
+    #access{
+        background-color: aquamarine;
+        font-size: 100px;
+    }
+    .space{
+      background-color: brown;
+      border: solid 1px;
+      color: white;
+      
+    }
+     
+   
+    .dropdown{
+        width: 100%;
+        background-color: darkgreen;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+        border-radius: 8px;
+      
+    }
+    .dropdown-ul {
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+       
+    }
+    .dropdown-ul>li{
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .dropdown-ul>li>a{
+        color: white;
+        text-decoration: none;
+    }
+   
+    
+    </style>
+</head>
+<body>
+    <center>
+    <h2>Hamra Core & Access Switches</h2>
+    </center>
+ <center>
+        <nav>
+            <ul>
+                <li class="home"><a href="index.html">Home</a></li>
+                <li><a href="tak.html">TAK</a></li>
+                <li><a href="oly.html">OLY</a></li>
+                <li><a href="ryn.html">RYN</a></li>
+                <li><a href="swd.html">SWD</a></li>
+                <li><a href="kbr.html">KBR</a></li>
+                <li><a href="qas.html">QAS</a></li>
+                <li><a href="cs.html">CS</a></li>
+                <li><a href="cs2.html">CS2</a></li>
+                <li><a href="suwh.html">SUWH</a></li>
+                <li><a href="bah.html">BAH</a></li>
+                <li><a href="dxb.html">DXB</a></li>
+                <li><a href="nrjs.html">NRJS</a></li>
+                <li><a href="gdr.html">GDR</a></li>
+                <li><a href="dq.html">DQ</a></li>
+                <li><a href="tsy.html">TSY</a></li>
+                <li><a href="Jed-Fah.html">Jed-Fah</a></li>
+                <li><a href="shf.html">SHF</a></li>
+                <li><a href="mtak.html">MTAK</a></li>
+                <li><a href="KHJ.html">KHJ</a></li>
+                <li><a href="ham.html">HAM</a></li>
+                <li><a href="Jed-Muh.html">Jed-Moh</a></li>
+               
+            </ul>
+        </nav>
+    </center>
+      <center>
+    
+    </center>
+     <div class="dropdown">
+        <ul class="dropdown-ul">
+            <li><a href="ham-na.html">Core & Edge Switches</a></li>
+            <li><a href="#">Firewall</a></li>
+            <li><a href="#">DC Swithces</a></li>
+            <li><a href="#">RiverBed</a></li>
+        </ul>
+    </div>    
+
+     <table>
+        
+        <th colspan="4"><h3 >Core Switches</h3></th>
+        </tr>
+    <tr>
+        <th>Branch Name</th>
+        <th>Floor</th>
+        <th>Core Name</th>
+        <th>IP Address</th>
+        
+    </tr>
+    <div>
+    <tr id="even">
+        <td rowspan="2">Hamra</td>
+        <td rowspan="2">B2</td>
+        <td>HAM-Core1</td>
+        <td>192.168.45.1</td>
+        
+       
+       
+      <tr id="even">
+        <td>HAM-Core2</td>
+        <td>192.168.45.2</td>
+        
+      <tr><th class="space" colspan="4"></th></tr>  
+     <th colspan="4"><h3>Access Switches & IPs</h3></th>
+     <tr><th class="space" colspan="4">Basement -2</th></tr>
+     <tr id="access">
+        <td>Floor</td>
+        <td>Zone</td>
+        <td>Rack</td>
+        <td>IP Address</td>
+        <tr>
+     
+    <tr>
+        <td rowspan="5">B2</td>
+        <td>ZA1</td>
+        <td>Rack-1</td>
+        <td>192.168.45.30</td>
+    </tr>  
+     <tr>
+        <td rowspan="2">ZA2</td>
+        <td>Rack-1</td>
+        <td>192.168.45.31</td>
+    </tr>
+    <tr>
+        
+        <td>Rack-2</td>
+        <td>192.168.45.32</td>
+    </tr>
+    <tr>
+        <td>ZB1</td>
+        <td>Rack-1</td>
+        <td>192.168.45.33</td>
+    </tr>
+    <tr>
+        <td>ZB2</td>
+        <td>Rack-2</td>
+        <td>192.168.45.34</td>
+    </tr>
+    
+    <tr><th class="space" colspan="4">Basement -1</th></tr>
+      <tr>
+        <td rowspan="4">B1</td>
+        <td rowspan="2">ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.35</td>
+    </tr>  
+     <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.36</td>
+    </tr>
+    <tr>
+        <td rowspan="2">ZB</td>
+        <td>Rack-1</td>
+        <td>192.168.45.37</td>
+    </tr>
+    <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.38</td>
+    </tr>
+     <tr><th class="space" colspan="4">Ground Floor</th></tr>
+     <tr>
+        <td rowspan="4">GF</td>
+        <td rowspan="2">ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.39</td>
+    </tr>  
+     <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.40</td>
+    </tr>
+    <tr>
+        <td rowspan="2">ZB</td>
+        <td>Rack-1</td>
+        <td>192.168.45.41</td>
+    </tr>
+    <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.42</td>
+    </tr>
+     <tr><th class="space" colspan="4">Floor -1</th></tr> 
+      <tr>
+        <td rowspan="4">F1</td>
+        <td rowspan="2">ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.43</td>
+    </tr>  
+     <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.44</td>
+    </tr>
+    <tr>
+        <td rowspan="2">ZB</td>
+        <td>Rack-1</td>
+        <td>192.168.45.45</td>
+    </tr>
+    <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.46</td>
+    </tr>
+     <tr><th class="space" colspan="4">Floor -2</th></tr> 
+      <tr>
+        <td rowspan="4">F2</td>
+        <td rowspan="2">ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.47</td>
+    </tr>  
+     <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.48</td>
+    </tr>
+    <tr>
+        <td rowspan="2">ZB</td>
+        <td>Rack-1</td>
+        <td>192.168.45.49</td>
+    </tr>
+    <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.50</td>
+    </tr>
+     <tr><th class="space" colspan="4">Floor -3</th></tr>
+      <tr>
+        <td rowspan="4">F3</td>
+        <td rowspan="2">ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.51</td>
+    </tr>  
+     <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.52</td>
+    </tr>
+    <tr>
+        <td rowspan="2">ZB</td>
+        <td>Rack-1</td>
+        <td>192.168.45.53</td>
+    </tr>
+    <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.54</td>
+    </tr>
+     <tr><th class="space" colspan="4">Floor -4</th></tr>
+      <tr>
+        <td rowspan="4">F4</td>
+        <td rowspan="2">ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.55</td>
+    </tr>  
+     <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.56</td>
+    </tr>
+    <tr>
+        <td rowspan="2">ZB</td>
+        <td>Rack-1</td>
+        <td>192.168.45.57</td>
+    </tr>
+    <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.58</td>
+    </tr>
+     <tr><th class="space" colspan="4">Floor-5</th></tr>
+      <tr>
+        <td rowspan="4">F5</td>
+        <td rowspan="2">ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.59</td>
+    </tr>  
+     <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.60</td>
+    </tr>
+    <tr>
+        <td rowspan="2">ZB</td>
+        <td>Rack-1</td>
+        <td>192.168.45.61</td>
+    </tr>
+    <tr>
+        <td>Rack-2</td>
+        <td>192.168.45.62</td>
+    </tr>
+     <tr><th class="space" colspan="4">Floor -6</th></tr>
+      <tr>
+        <td rowspan="2">F6</td>
+        <td>ZA</td>
+        <td>Rack-1</td>
+        <td>192.168.45.63</td>
+    </tr>  
+     <tr>
+        <td>ZB</td>
+        <td>Rack-2</td>
+        <td>192.168.45.64</td>
+    </tr>

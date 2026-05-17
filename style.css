@@ -1,0 +1,41 @@
+html{
+    background-color: #869960;
+}
+
+h1{
+    background-color: blueviolet;
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+img{
+    width: 550px;
+    height: 450px;
+    display: inline-block;
+    margin: 75px;
+    border-radius: 12%;
+    border-color: rgb(12, 21, 2);
+    border-style: groove;
+    
+    
+}
+.branch{
+        display: inline;
+        color: red;
+        
+        
+}
+.device{
+    display: inline;
+
+}
+    
+    
+    
+
+
+
+
+
+
